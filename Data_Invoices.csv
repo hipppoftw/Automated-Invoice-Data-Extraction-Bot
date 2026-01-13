@@ -1,0 +1,16 @@
+,Filename,Invoice Number,Total Amount,Raw Text Snippet
+0,invoice_004.pdf,Number,500.00,"ACME Corp Solutions
+Bill To: John Doe Enterprises
+"
+1,invoice_005.pdf,Number,650.00,"ACME Corp Solutions
+Bill To: John Doe Enterprises
+"
+2,invoice_001.pdf,Number,450.00,"ACME Corp Solutions
+Bill To: John Doe Enterprises
+"
+3,invoice_005,Number,650.00,"ACME Corp Solutions
+Bill To: John Doe Enterprises
+"
+4,invoice_004,Number,500.00,"ACME Corp Solutions
+Bill To: John Doe Enterprises
+"
